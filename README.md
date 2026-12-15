@@ -1,3 +1,5 @@
+> このリポジトリは [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) の `pstack` に Orca 向けのプラグイン設定（`orca-plugin.json`）を追加したフォークです。
+
 # pstack
 
 i'm [poteto](https://x.com/poteto). i'm not a president or ceo, but i've worked with millions of lines of code at Meta, Netflix, and Cursor. i'm also on the react core team where i help build and maintain react compiler.
