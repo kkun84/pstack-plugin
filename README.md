@@ -1,3 +1,4 @@
+> [!NOTE]
 > このリポジトリは [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) の `pstack` に Orca 向けのプラグイン設定（`orca-plugin.json`）を追加したフォークです。
 
 # pstack
